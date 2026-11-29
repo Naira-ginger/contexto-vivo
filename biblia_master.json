@@ -1,0 +1,54 @@
+[
+  {
+    "livro_id": "GEN",
+    "capitulo": 1,
+    "interface_traducoes": {
+      "pt": { "livro_nome": "Gênesis", "botao_resumo": "Resumo", "titulo_resumo": "Resumo do Capítulo 1" },
+      "en": { "livro_nome": "Genesis", "botao_resumo": "Summary", "titulo_resumo": "Chapter 1 Summary" },
+      "es": { "livro_nome": "Génesis", "botao_resumo": "Resumen", "titulo_resumo": "Resumen del Capítulo 1" }
+    },
+    "textos_biblicos": {
+      "pt": [
+        "1 No princípio, criou Deus os céus e a terra.",
+        "2 E a terra era sem forma e vazia; e havia trevas sobre a face do abismo; e o Espírito de Deus se movia sobre a face das águas.",
+        "3 E disse Deus: Haja luz. E houve luz.",
+        "4 E viu Deus que era boa a luz; e fez Deus separação entre a luz e as trevas.",
+        "5 E Deus chamou à luz Dia; e às trevas chamou Noite. E foi a tarde e a manhã: o dia primeiro.",
+        "6 E disse Deus: Haja uma expansão no meio das águas, e haja separação entre águas e águas.",
+        "7 E fez Deus a expansão e fez separação entre as águas que estavam debaixo da expansão e as águas que estavam sobre a expansão. E assim foi.",
+        "8 E chamou Deus à expansão Céus; e foi a tarde e a manhã: o dia segundo.",
+        "9 E disse Deus: Ajuntem-se as águas debaixo dos céus num lugar; e apareça a porção seca. E assim foi.",
+        "10 E chamou Deus à porção seca Terra; e ao ajuntamento das águas chamou Mares. E viu Deus que era bom."
+      ],
+      "en": [
+        "1 In the beginning God created the heaven and the earth.",
+        "2 And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters.",
+        "3 And God said, Let there be light: and there was light.",
+        "4 And God saw the light, that it was good; and God divided the light from the darkness.",
+        "5 And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.",
+        "6 And God said, Let there be a firmament in the midst of the waters, and let it divide the waters from the waters.",
+        "7 And God made the firmament, and divided the waters which were under the firmament from the waters which were above the firmament: and it was so.",
+        "8 And God called the firmament Heaven. And the evening and the morning were the second day.",
+        "9 And God said, Let the waters under the heaven be gathered together unto one place, and let the dry land appear: and it was so.",
+        "10 And God called the dry land Earth; and the gathering together of the waters called he Seas: and God saw that it was good."
+      ],
+      "es": [
+        "1 En el principio crió Dios los cielos y la tierra.",
+        "2 Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la haz del abismo, y el Espíritu de Dios se movía sobre la haz de las aguas.",
+        "3 Y dijo Dios: Sea la luz: y fué la luz.",
+        "4 Y vió Dios la luz que era buena; y apartó Dios la luz de las tinieblas.",
+        "5 Y llamó Dios á la luz Día, y á las tinieblas llamó Noche: y fué la tarde y la mañana el día uno.",
+        "6 E dijo Dios: Haya un expansión en medio de las aguas, y separe las aguas de las aguas.",
+        "7 E hizo Dios la expansión, y apartó las aguas que estaban debajo de la expansión, de las aguas que estaban sobre la expansión: y fué así.",
+        "8 Y llamó Dios á la expansión Cielos: y fué la tarde y la mañana el día segundo.",
+        "9 Y dijo Dios: Júntense las aguas que están debajo de los cielos en un lugar, y descúbrase la seca: y fué así.",
+        "10 Y llamó Dios á la seca Tierra, y al juntar de las aguas llamó Mares: y vió Dios que era bueno."
+      ]
+    },
+    "resumos_estaticos": {
+      "pt": "Este capítulo inaugura as Escrituras Sagradas narrando a soberania criativa de Deus. Ele transforma o caos primordial e o vazio em um cosmos perfeitamente ordenado em seis dias através da Sua Palavra falada, culminando na criação da humanidade à Sua imagem.",
+      "en": "This chapter opens the Holy Scriptures by recounting the creative sovereignty of God. He transforms primordial chaos and emptiness into a perfectly ordered cosmos over six days through His spoken Word, culminating in the creation of humanity in His image.",
+      "es": "Este capítulo abre las Sagradas Escrituras narrando la soberanía creativa de Dios. Transforma el caos primordial y el vacío en un cosmos perfectamente ordenado en seis días a través de Su Palabra hablada, culminando en la creación de la humanidad a Su imagen."
+    }
+  }
+]
