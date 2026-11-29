@@ -1559,3 +1559,11 @@ a.vref { color: var(--gold-dark); font-weight: 700; text-decoration: underline; 
 a.vref:hover, a.vref:focus-visible { color: var(--accent); }
 :root[data-theme="dark"] a.vref { color: #FFBE98; }
 :root[data-theme="dark"] a.vref:hover, :root[data-theme="dark"] a.vref:focus-visible { color: #7BC4C4; }
+
+.media-card video { width: 100%; max-height: 60vh; border-radius: 12px; background: #000; }
+
+/* subtitulo MERGULHANDO em evidencia (Naira Tg1222) */
+.dialog-header p.module-sub { font-family: inherit; font-weight: 800 !important; margin: 4px 0 0; font-weight: 800; font-size: 1.05rem; letter-spacing: .02em; text-transform: uppercase; color: inherit; opacity: .85; }
+
+.tab-sum { margin: 0 0 14px; padding: 8px 12px; border-left: 3px solid currentColor; font-style: italic; opacity: .8; }
+.audio-item video { width: 100%; max-height: 60vh; border-radius: 12px; background: #000; }

@@ -3,16 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contexto Vivo · Bíblia e lições</title>
-    <link rel="stylesheet" href="./styles.css?v=2" />
+    <title>LEGÍTIMO · MERGULHANDO NA PALAVRA</title>
+    <link rel="stylesheet" href="./styles.css?v=8" />
   </head>
   <body>
     <div class="app-shell">
       <aside class="sidebar" aria-label="Navegacao principal">
         <div class="brand">
-          <div class="brand-mark" aria-hidden="true">CV</div>
+          <div class="brand-mark" aria-hidden="true">L</div>
           <div>
-            <strong>Contexto Vivo</strong>
+            <strong>LEGÍTIMO</strong>
             <span data-i18n="brandSub">Bíblia e lições em contexto</span>
           </div>
         </div>
@@ -20,7 +20,7 @@
         <nav class="nav-tabs" aria-label="Areas do app">
           <button class="nav-tab" data-view="bible" data-scene="a" type="button"><span aria-hidden="true">01</span><bdi class="nav-label">Biblia</bdi></button>
           <button class="nav-tab" data-view="reader" data-scene="b" type="button"><span aria-hidden="true">02</span><bdi class="nav-label">Leitura</bdi></button>
-          <button class="nav-tab active" data-view="lessons" data-scene="c" type="button"><span aria-hidden="true">03</span><bdi class="nav-label">Licoes</bdi></button>
+          <button class="nav-tab active" data-view="lessons" data-scene="c" type="button"><span aria-hidden="true">03</span><bdi class="nav-label">MERGULHANDO NA PALAVRA</bdi></button>
           <button class="nav-tab" data-view="media" data-scene="d" type="button"><span aria-hidden="true">04</span><bdi class="nav-label">Midia</bdi></button>
           <button class="nav-tab" data-view="path" data-scene="a" type="button"><span aria-hidden="true">05</span><bdi class="nav-label">Minha trilha</bdi></button>
           <button class="nav-tab" data-view="access" data-scene="b" type="button"><span aria-hidden="true">06</span><bdi class="nav-label">Acesso</bdi></button>
@@ -176,7 +176,7 @@
             <form class="admin-form" id="lessonForm">
               <div>
                 <span class="eyebrow">Painel administrativo</span>
-                <h2>Cadastrar licao</h2>
+                <h2>Cadastrar mergulho</h2>
               </div>
               <label>Titulo
                 <input name="title" required placeholder="Ex.: Daniel escolhe ser fiel" />
@@ -202,7 +202,7 @@
               <label>Objetivo espiritual
                 <textarea name="goal" required placeholder="A crianca entende que..."></textarea>
               </label>
-              <button type="submit">Salvar licao de exemplo</button>
+              <button type="submit">Salvar mergulho de exemplo</button>
               <p class="result-text" id="lessonAdminResult"></p>
             </form>
             <form class="admin-form" id="chapterForm">
@@ -267,7 +267,7 @@
           <h2></h2>
           <p></p>
           <div class="card-actions">
-            <button type="button" class="primary-action">Abrir licao</button>
+            <button type="button" class="primary-action">Abrir mergulho</button>
             <button type="button" class="secondary-action">Materiais</button>
           </div>
         </div>
@@ -291,8 +291,8 @@
     <dialog class="module-dialog" id="lessonModuleDialog">
       <div class="dialog-header">
         <div>
-          <span class="eyebrow" id="moduleMeta">Modulo da licao</span>
           <h2 id="moduleTitle">Materiais</h2>
+          <p class="module-sub" id="moduleMeta">Módulo do mergulho</p>
         </div>
         <button id="moduleDone" type="button">Marcar feita</button>
         <button class="icon-action" id="closeModule" type="button" title="Fechar" aria-label="Fechar">x</button>
@@ -301,8 +301,9 @@
       <article class="lessonbody" id="moduleContent"></article>
     </dialog>
 
-    <script src="./biblia.js?v=2"></script>
-    <script src="./licoes.js?v=3"></script>
-    <script src="./script.js?v=2"></script>
+    <script src="./biblia.js?v=8"></script>
+    <script src="./licoes.js?v=8"></script>
+    <script src="./extras.js?v=8"></script>
+    <script src="./script.js?v=8"></script>
   </body>
 </html>

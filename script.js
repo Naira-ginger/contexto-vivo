@@ -1,4 +1,4 @@
-// Contexto Vivo 4x4 (Naira Tg8597/8623, 29/11): o app original app-8765 agora le
+// LEGÍTIMO 4x4 (Naira Tg8597/8623, 29/11): o app original app-8765 agora le
 // a Biblia de biblia.js (window.BIBLIA: PT Almeida 1911, EN KJV, ES RV1909) e as
 // 16 licoes de licoes.js (window.LICOES: 4 licoes x 4 idades, texto revisado da Naira).
 const bibleData = window.BIBLIA || [];
@@ -10,75 +10,79 @@ const pilotModules = {
   "nasc-jesus-pt": {
     historia: `<p class="eyebrow">Lição auditada - 6 a 10 anos - PT-BR - Almeida 1911</p><h2>O nascimento de Jesus</h2><p>Uma viagem enorme, um rei com medo e uma fuga de madrugada - e nada disso atrapalhou, porque Deus já cuidava de Jesus antes mesmo de Ele nascer.</p><ol class="story"><li><b>Nazaré.</b> O anjo Gabriel aparece a Maria acordada; ela pergunta, ouve a resposta e aceita: "eis aqui a serva do Senhor".<small>Lucas 1.26-38</small></li><li><b>O sonho de José.</b> Um anjo fala a José dentro de um sonho; ele acorda e obedece em tudo, sem discutir nem adiar.<small>Mateus 1.18-25</small></li><li><b>Viagem a Belém.</b> Um decreto do imperador manda recensear o povo. A família de José vem de Davi, então vão a Belém. Não há lugar, e o menino é posto numa manjedoura.<small>Lucas 2.1-7</small></li><li><b>Os pastores.</b> De noite, no campo, o anjo anuncia o Salvador; uma multidão celestial louva a Deus. Os pastores vão depressa e acham tudo como foi dito.<small>Lucas 2.8-20</small></li><li><b>Os magos e Herodes.</b> Homens do Oriente seguem uma estrela até Jerusalém. Herodes se perturba. Eles encontram o menino numa casa, o adoram e abrem ouro, incenso e mirra.<small>Mateus 2.1-12</small></li><li><b>Fuga e volta.</b> Avisado em sonho, José parte de madrugada para o Egito. Depois da morte de Herodes, a família volta e vai morar em Nazaré.<small>Mateus 2.13-23</small></li></ol><p class="note">Texto bíblico da lição auditada. O cheiro, a palha e os animais da manjedoura são <span class="tag">dramatização</span> - Lucas 2.7 diz apenas que não havia lugar e que o menino foi posto numa manjedoura.</p>`,
     cenas: `<p class="eyebrow">6 cenas ilustradas</p><h2>Plano de cenas</h2><div class="scenes"><div class="scene"><span>01</span><strong>Gabriel e Maria em Nazaré</strong><small>Foco: o rosto de Maria ouvindo o anjo</small></div><div class="scene"><span>02</span><strong>O sonho de José</strong><small>Foco: José adormecido, a luz do anjo</small></div><div class="scene"><span>03</span><strong>A estrada até Belém</strong><small>Foco: os dois pequenos numa estrada larga</small></div><div class="scene"><span>04</span><strong>A manjedoura</strong><small>Foco: o menino enrolado em panos</small></div><div class="scene"><span>05</span><strong>O anúncio aos pastores</strong><small>Foco: a luz rompendo o campo escuro</small></div><div class="scene"><span>06</span><strong>A casa dos magos</strong><small>Foco: os tesouros abertos diante do menino</small></div></div><p class="note">Ilustrações <span class="tag">pendente: método de arte</span>. Não mostrar os magos como três reis nem junto da manjedoura (Mateus 2.11 diz "casa"). <span class="tag">dramatização</span>: número de animais e roupa de figurantes.</p>`,
-    mapa: `<p class="eyebrow">Mapa da história</p><h2>Seis lugares para percorrer</h2><div class="route"><div><span>1</span><strong>Nazaré</strong></div><div><span>2</span><strong>Belém</strong></div><div><span>3</span><strong>Jerusalém</strong></div><div><span>4</span><strong>Belém</strong></div><div><span>5</span><strong>Egito</strong></div><div><span>6</span><strong>Nazaré</strong></div></div><p>Em cada ponto, conte o que aconteceu ali: o anúncio a Maria (Nazaré), o nascimento (Belém), a pergunta dos magos (Jerusalém), o encontro na casa (Belém), a fuga (Egito) e a volta (Nazaré).</p><p class="note">Percurso tirado do Desafio 1 da lição. <span class="tag">conexão canônica</span> Miqueias 5.2: Belém foi anunciada séculos antes como a cidade de onde viria aquele que governaria Israel (Mateus 2.4-6).</p>`,
-    contexto: `<p class="eyebrow">3 cards de contexto</p><h2>Leia com cuidado</h2><div class="contexts"><article><b>Quatro relatos, dois nascimentos</b><p>Mateus, Marcos, Lucas e João contam a vida de Jesus; só Mateus e Lucas narram o nascimento. Mateus conta pelo lado de José; Lucas, pelo lado de Maria.</p></article><article><b>Anjo acordada, anjo em sonho</b><p>A Maria o anjo aparece acordada, e ela conversa (Lucas 1.28-38). A José o anjo aparece sempre em sonho, e ele nunca responde - só acorda e faz (Mateus 1.20; 2.13; 2.19).</p></article><article><b>O que o texto não diz</b><p>Lucas 2.7 não cita estábulo, animais nem dono de hospedaria. Mateus não diz que os magos eram três, nem reis, nem que chegaram na noite dos pastores.</p></article></div>`,
+    mapa: `<p class="eyebrow">Mapa da história</p><h2>Seis lugares para percorrer</h2><div class="route"><div><span>1</span><strong>Nazaré</strong></div><div><span>2</span><strong>Belém</strong></div><div><span>3</span><strong>Jerusalém</strong></div><div><span>4</span><strong>Belém</strong></div><div><span>5</span><strong>Egito</strong></div><div><span>6</span><strong>Nazaré</strong></div></div><p>Em cada ponto, conte o que aconteceu ali: o anúncio a Maria (Nazaré), o nascimento (Belém), a pergunta dos magos (Jerusalém), o encontro na casa (Belém), a fuga (Egito) e a volta (Nazaré).</p><p>Miqueias 5.2: Belém foi anunciada séculos antes como a cidade de onde viria aquele que governaria Israel (Mateus 2.4-6).</p>`,
+    contexto: `<h2>Leia com cuidado</h2><div class="contexts"><article><b>Quatro relatos, dois nascimentos</b><p>Mateus, Marcos, Lucas e João contam a vida de Jesus; só Mateus e Lucas narram o nascimento. Mateus conta pelo lado de José; Lucas, pelo lado de Maria.</p></article><article><b>Anjo acordada, anjo em sonho</b><p>A Maria o anjo aparece acordada, e ela conversa (Lucas 1.28-38). A José o anjo aparece sempre em sonho, e ele nunca responde - só acorda e faz (Mateus 1.20; 2.13; 2.19).</p></article><article><b>O que o texto não diz</b><p>Lucas 2.7 não cita estábulo, animais nem dono de hospedaria. Mateus não diz que os magos eram três, nem reis, nem que chegaram na noite dos pastores.</p></article></div>`,
     desafio: `<p class="eyebrow">Tela de desafio</p><h2>O que a Bíblia não diz?</h2><p>Procure cada frase no texto bíblico antes de responder. As três são falsas.</p><ul class="checks"><li>Eram três reis magos, chamados Belchior, Gaspar e Baltazar.<small>Conferir: Mateus 2.1 e 2.11</small></li><li>Os homens do Oriente chegaram a manjedoura na mesma noite dos pastores.<small>Conferir: Mateus 2.11 e Lucas 2.16</small></li><li>O dono da hospedaria mandou a família embora.<small>Conferir: Lucas 2.7</small></li></ul><p class="note">Para fechar: por que aprendemos essas coisas se elas não estão escritas? Qual é a melhor maneira de saber se algo é verdade?</p>`,
-    quiz: `<p class="eyebrow">Mini quiz</p><h2>Quatro perguntas</h2><ol class="story"><li>Quem apareceu a Maria em Nazaré? <b>O anjo Gabriel.</b><small>Lucas 1.26-27</small></li><li>Como o anjo falou com José? <b>Dentro de um sonho.</b><small>Mateus 1.20</small></li><li>Onde os magos encontraram o menino? <b>Numa casa, não na manjedoura.</b><small>Mateus 2.11</small></li><li>Para onde a família fugiu por causa de Herodes? <b>Para o Egito.</b><small>Mateus 2.13-14</small></li></ol><p class="note">Resposta certa em negrito. Só o que o texto diz - sem pegadinha.</p>`,
-    conversa: `<p class="eyebrow">Conversa em família</p><h2>Uma pergunta para abrir</h2><blockquote>"Olhando esse caminho todo - Nazaré, Belém, Egito, Nazaré de novo - quantas vezes a família teve que mudar de lugar por causa de um aviso de Deus?"</blockquote><p>Depois: Deus deu a notícia primeiro a uns pastores que trabalhavam de noite, e não aos reis nem aos ricos. Por que será que Ele escolheu assim?</p><p class="note">Perguntas tiradas dos fechamentos dos Desafios 1 e 2 da lição.</p>`,
-    missao: `<p class="eyebrow">Missão fora da tela</p><h2>Olhar para quem passa despercebido</h2><p>Nesta semana, junto com um adulto, escolha uma pessoa que quase ninguém nota - alguém que limpa, vigia ou atende - e faça algo concreto por ela: um bilhete de agradecimento, um lanche, uma ajuda.</p><p class="note"><span class="tag">aplicação</span> Nasce de "Deus deu valor aos pastores, que quase ninguém considerava importantes" (Lucas 2.8-18) - é um passo prático proposto pela lição, não uma ordem do texto.</p>`,
+    quiz: `<p class="eyebrow">Mini quiz</p><h2>Quatro perguntas</h2><ol class="story"><li>Quem apareceu a Maria em Nazaré? <b>O anjo Gabriel.</b><small>Lucas 1.26-27</small></li><li>Como o anjo falou com José? <b>Dentro de um sonho.</b><small>Mateus 1.20</small></li><li>Onde os magos encontraram o menino? <b>Numa casa, não na manjedoura.</b><small>Mateus 2.11</small></li><li>Para onde a família fugiu por causa de Herodes? <b>Para o Egito.</b><small>Mateus 2.13-14</small></li></ol>`,
+    conversa: `<p class="eyebrow">Conversa em família</p><h2>Uma pergunta para abrir</h2><blockquote>"Olhando esse caminho todo - Nazaré, Belém, Egito, Nazaré de novo - quantas vezes a família teve que mudar de lugar por causa de um aviso de Deus?"</blockquote><p>Depois: Deus deu a notícia primeiro a uns pastores que trabalhavam de noite, e não aos reis nem aos ricos. Por que será que Ele escolheu assim?</p>`,
+    missao: `<p class="eyebrow">Missão fora da tela</p><h2>Olhar para quem passa despercebido</h2><p>Nesta semana, junto com um adulto, escolha uma pessoa que quase ninguém nota - alguém que limpa, vigia ou atende - e faça algo concreto por ela: um bilhete de agradecimento, um lanche, uma ajuda.</p>`,
   },
 };
-const PILOT = { "nasc-7": pilotModules["nasc-jesus-pt"] };
+const PILOT = Object.assign({}, window.EXTRAS || {}, { "nasc-7": pilotModules["nasc-jesus-pt"] });
 
-// Midia real (2 audios da Luz Verdadeira 15-18). Video NotebookLM = em preparacao.
+// Midia real: audios Luz 15-18 + podcasts + videos nasc-7/temp-7.
 const MEDIA = [
   { lesson: "luz-15", type: "podcast", format: "audio", src: "./media/luz-15-etapa-1.mp3", title: { pt: "A Criação e a Luz Verdadeira · 15-18 · Etapa 1", en: "Creation and the True Light · 15-18 · Part 1", es: "La Creación y la Luz Verdadera · 15-18 · Etapa 1" }, status: "ok" },
   { lesson: "luz-15", type: "podcast", format: "audio", src: "./media/luz-15-etapa-2.mp3", title: { pt: "A Criação e a Luz Verdadeira · 15-18 · Etapa 2", en: "Creation and the True Light · 15-18 · Part 2", es: "La Creación y la Luz Verdadera · 15-18 · Etapa 2" }, status: "ok" },
-  ...LIC.series.map((s) => ({ lesson: "", serie: s.id, type: "video", format: "video", src: "", title: s.titulo, status: "planned" })),
+  // EM CONFERENCIA, arquivo ausente: { lesson: "luz-15", type: "podcast", format: "audio", src: "./media/luz-15-podcast-pt.m4a", title: { pt: "Podcast · A Criação e a primeira luz · A luz do mundo antes do sol · 15-18 (PT)", en: "Podcast · Creation and the first light · The light of the world before the sun · 15-18 (PT)", es: "Podcast · La Creación y la primera luz · La luz del mundo antes del sol · 15-18 (PT)" }, status: "pendente" },
+  // EM CONFERENCIA, arquivo ausente: { lesson: "luz-15", type: "podcast", format: "audio", src: "./media/luz-15-podcast-en.m4a", title: { pt: "Podcast · A Criação e a primeira luz · The Light Before the Sun · 15-18 (EN)", en: "Podcast · Creation and the first light · The Light Before the Sun · 15-18 (EN)", es: "Podcast · La Creación y la primera luz · The Light Before the Sun · 15-18 (EN)" }, status: "pendente" },
+  // EM CONFERENCIA, arquivo ausente: { lesson: "nasc-7", serie: "nasc", type: "video", format: "video", src: "./media/nasc-7-video.mp4", title: { pt: "Vídeo · Nascimento de Jesus · Rei nascido numa manjedoura · 7-10", en: "Video · The Birth of Jesus · A King born in a manger · 7-10 (PT)", es: "Video · El Nacimiento de Jesús · Rey nacido en un pesebre · 7-10 (PT)" }, status: "pendente" },
+  // EM CONFERENCIA, arquivo ausente: { lesson: "temp-7", serie: "temp", type: "video", format: "video", src: "./media/temp-7-video.mp4", title: { pt: "Vídeo · Jesus e a tempestade · Jesus acalma a tempestade · 7-10", en: "Video · Jesus and the storm · Jesus calms the storm · 7-10 (PT)", es: "Video · Jesús y la tempestad · Jesús calma la tempestad · 7-10 (PT)" }, status: "pendente" },
+  ...LIC.series.filter((s) => s.id === "luz" || s.id === "dan").map((s) => ({ lesson: "", serie: s.id, type: "video", format: "video", src: "", title: s.titulo, status: "planned" })),
 ];
 
 const T = {
   pt: {
-    nav: { bible: "Bíblia", reader: "Leitura", lessons: "Lições", media: "Mídia", path: "Minha trilha", access: "Acesso", admin: "Painel", preflight: "Preflight" },
-    kick: { reader: "Modo leitura", lessons: "4 lições × 4 idades", media: "Áudios e vídeos", path: "Sequência de estudo", access: "Produto internacional", admin: "Dados locais", preflight: "Checklist técnico" },
-    brandSub: "Bíblia e lições em contexto", bookmark: "Marcador", savedHere: "Salvo neste dispositivo", continue: "Continuar leitura", search: "Buscar", searchPh: "Livro, lição ou tema", lang: "Idioma",
+    nav: { bible: "Bíblia", reader: "Leitura", lessons: "MERGULHANDO NA PALAVRA", media: "Mídia", path: "Minha trilha", access: "Acesso", admin: "Painel", preflight: "Preflight" },
+    kick: { reader: "Modo leitura", lessons: "4 mergulhos × 4 idades", media: "Áudios e vídeos", path: "Sequência de estudo", access: "Produto internacional", admin: "Dados locais", preflight: "Checklist técnico" },
+    brandSub: "Bíblia e mergulhos em contexto", bookmark: "Marcador", savedHere: "Salvo neste dispositivo", continue: "Continuar leitura", search: "Buscar", searchPh: "Livro, mergulho ou tema", lang: "Idioma",
     all: "Todos", allAges: "Todas", old: "Antigo", new: "Novo", openBookmark: "Abrir marcador", oldT: "Antigo Testamento", newT: "Novo Testamento",
-    readChapter: "Ler capítulo", usedIn: (n) => (n ? "Usado em " + n + (n === 1 ? " lição" : " lições") : "Leitura"),
-    back: "Voltar", backLesson: "Voltar à lição", prev: "Anterior", next: "Próximo", mark: "Marcador", copy: "Copiar", fav: "Favorito",
-    years: "anos", open: "Abrir lição", done: "Feita", markDone: "Marcar feita", undone: "Desmarcar", noLesson: "Nenhuma lição para este filtro.", noChapter: "Nenhum capítulo para este filtro.",
-    tabs: { inicio: "Para começar", historia: "A história", biblia: "Na Bíblia", desafio: "Desafio", aprend: "Aprendemos", orar: "Oração", diario: "Meu diário", midia: "Mídia", mapa: "Mapa", contexto: "Contexto", quiz: "Quiz", conversa: "Conversa", missao: "Missão" },
+    readChapter: "Ler capítulo", usedIn: (n) => (n ? "Usado em " + n + (n === 1 ? " mergulho" : " mergulhos") : "Leitura"),
+    back: "Voltar", backLesson: "Voltar ao mergulho", prev: "Anterior", next: "Próximo", mark: "Marcador", copy: "Copiar", fav: "Favorito",
+    years: "anos", open: "Abrir mergulho", done: "Feito", markDone: "Marcar feito", undone: "Desmarcar", noLesson: "Nenhum mergulho para este filtro.", noChapter: "Nenhum capítulo para este filtro.",
+    tabs: { inicio: "Para começar", historia: "A história", biblia: "Na Bíblia", desafio: "Desafio", aprend: "Aprendemos", orar: "Oração", diario: "Mergulho no mistério", midia: "Vídeo e podcast", midiaPod: "Podcast", midiaVid: "Vídeo", mapa: "Mapa", contexto: "Contexto", quiz: "Quiz", conversa: "Conversa", missao: "Missão" },
     answers: "Ver respostas", central: "Frase central", passage: "Passagem", refsHelp: "Toque numa referência para ler o versículo na Bíblia, destacado.",
-    diaryHelp: "Escreva o que você aprendeu, uma pergunta ou uma oração. Fica salvo só neste aparelho.", diaryPh: "Hoje eu aprendi que...", saved: "Salvo", empty: "Esta parte ainda não foi escrita nesta faixa.",
-    trans: "", lessonsWord: "Lições", progress: "Progresso", languages: "Idiomas", doneLocal: "feitas neste aparelho",
+    diaryHelp: "Mergulho no mistério é o seu diário. Aqui é o seu tempo em secreto, em que você conversa com o Espírito Santo e anota tudo o que Ele traz ao seu coração. Fica salvo só neste aparelho.", diaryPh: "Hoje eu aprendi que...", saved: "Salvo", empty: "Esta parte ainda não foi escrita nesta faixa.", soon: "O vídeo e o podcast desta lição estão sendo preparados e chegam em breve.", soonPod: "O podcast desta lição está sendo preparado e chega em breve.", soonVid: "O vídeo desta lição está sendo preparado e chega em breve.",
+    trans: "", lessonsWord: "MERGULHANDO NA PALAVRA", progress: "Progresso", languages: "Idiomas", doneLocal: "feitos neste aparelho",
     chapters: "Capítulos", testaments: "Testamentos", favs: "Favoritos", offline: "no app, offline", oldnew: "antigo e novo", local: "salvos localmente",
-    audios: "Áudios", videos: "Vídeos", planned: "em preparação", ready: "pronto", videoOf: "Vídeo da lição",
-    pathTitle: "4 lições × 4 idades", pathText: (d) => d + " de 16 lições feitas neste aparelho.", summaryNone: "Este capítulo aparece nas lições:", summaryNoLessons: "Resumo ainda não escrito para este capítulo.",
+    audios: "Áudios", videos: "Vídeos", planned: "em preparação", ready: "pronto", videoOf: "Vídeo do mergulho",
+    pathTitle: "4 mergulhos × 4 idades", pathText: (d) => d + " de 16 mergulhos feitos neste aparelho.", summaryNone: "Este capítulo aparece nos mergulhos:", summaryNoLessons: "Resumo ainda não escrito para este capítulo.",
     copied: "Copiado.",
   },
 
   en: {
-    nav: { bible: "Bible", reader: "Reading", lessons: "Lessons", media: "Media", path: "My path", access: "Access", admin: "Panel", preflight: "Preflight" },
-    kick: { reader: "Reading mode", lessons: "4 lessons × 4 ages", media: "Audio and video", path: "Study sequence", access: "International product", admin: "Local data", preflight: "Technical checklist" },
-    brandSub: "Bible and lessons in context", bookmark: "Bookmark", savedHere: "Saved on this device", continue: "Continue reading", search: "Search", searchPh: "Book, lesson or theme", lang: "Language",
+    nav: { bible: "Bible", reader: "Reading", lessons: "DIVING INTO THE WORD", media: "Media", path: "My path", access: "Access", admin: "Panel", preflight: "Preflight" },
+    kick: { reader: "Reading mode", lessons: "4 dives × 4 ages", media: "Audio and video", path: "Study sequence", access: "International product", admin: "Local data", preflight: "Technical checklist" },
+    brandSub: "Bible and dives in context", bookmark: "Bookmark", savedHere: "Saved on this device", continue: "Continue reading", search: "Search", searchPh: "Book, dive or theme", lang: "Language",
     all: "All", allAges: "All", old: "Old", new: "New", openBookmark: "Open bookmark", oldT: "Old Testament", newT: "New Testament",
-    readChapter: "Read chapter", usedIn: (n) => (n ? "Used in " + n + (n === 1 ? " lesson" : " lessons") : "Reading"),
-    back: "Back", backLesson: "Back to lesson", prev: "Previous", next: "Next", mark: "Bookmark", copy: "Copy", fav: "Favorite",
-    years: "years", open: "Open lesson", done: "Done", markDone: "Mark done", undone: "Unmark", noLesson: "No lessons for this filter.", noChapter: "No chapters for this filter.",
-    tabs: { inicio: "Getting started", historia: "The story", biblia: "In the Bible", desafio: "Challenge", aprend: "What we learned", orar: "Prayer", diario: "My journal", midia: "Media", mapa: "Map", contexto: "Context", quiz: "Quiz", conversa: "Talk", missao: "Mission" },
+    readChapter: "Read chapter", usedIn: (n) => (n ? "Used in " + n + (n === 1 ? " dive" : " dives") : "Reading"),
+    back: "Back", backLesson: "Back to the dive", prev: "Previous", next: "Next", mark: "Bookmark", copy: "Copy", fav: "Favorite",
+    years: "years", open: "Open dive", done: "Done", markDone: "Mark done", undone: "Unmark", noLesson: "No dives for this filter.", noChapter: "No chapters for this filter.",
+    tabs: { inicio: "Getting started", historia: "The story", biblia: "In the Bible", desafio: "Challenge", aprend: "What we learned", orar: "Prayer", diario: "Into the mystery", midia: "Video and podcast", midiaPod: "Podcast", midiaVid: "Video", mapa: "Map", contexto: "Context", quiz: "Quiz", conversa: "Talk", missao: "Mission" },
     answers: "Show answers", central: "Key sentence", passage: "Passage", refsHelp: "Tap a reference to read the highlighted verse in the Bible.",
-    diaryHelp: "Write what you learned, a question or a prayer. It is saved only on this device.", diaryPh: "Today I learned that...", saved: "Saved", empty: "This part has not been written for this age group yet.",
-    transOk: "English translation of the lesson, under review. Bible verses: KJV.", trans: "Translation of the lesson text is under review: the text below is in Portuguese. Bible verses are in English (KJV).", lessonsWord: "Lessons", progress: "Progress", languages: "Languages", doneLocal: "done on this device",
+    diaryHelp: "Into the mystery is your journal. This is your secret time to talk with the Holy Spirit and write down everything He brings to your heart. It is saved only on this device.", diaryPh: "Today I learned that...", saved: "Saved", empty: "This part has not been written for this age group yet.", soon: "The video and podcast for this lesson are being prepared and are coming soon.", soonPod: "The podcast for this lesson is being prepared and is coming soon.", soonVid: "The video for this lesson is being prepared and is coming soon.",
+    transOk: "English translation of the dive, under review. Bible verses: KJV.", trans: "Translation of the dive text is under review: the text below is in Portuguese. Bible verses are in English (KJV).", lessonsWord: "DIVING INTO THE WORD", progress: "Progress", languages: "Languages", doneLocal: "done on this device",
     chapters: "Chapters", testaments: "Testaments", favs: "Favorites", offline: "in the app, offline", oldnew: "old and new", local: "saved locally",
-    audios: "Audio", videos: "Videos", planned: "in preparation", ready: "ready", videoOf: "Lesson video",
-    pathTitle: "4 lessons × 4 ages", pathText: (d) => d + " of 16 lessons done on this device.", summaryNone: "This chapter appears in the lessons:", summaryNoLessons: "Summary not written yet for this chapter.",
+    audios: "Audio", videos: "Videos", planned: "in preparation", ready: "ready", videoOf: "Dive video",
+    pathTitle: "4 dives × 4 ages", pathText: (d) => d + " of 16 dives done on this device.", summaryNone: "This chapter appears in the dives:", summaryNoLessons: "Summary not written yet for this chapter.",
     copied: "Copied.",
   },
 
   es: {
-    nav: { bible: "Biblia", reader: "Lectura", lessons: "Lecciones", media: "Medios", path: "Mi camino", access: "Acceso", admin: "Panel", preflight: "Preflight" },
-    kick: { reader: "Modo lectura", lessons: "4 lecciones × 4 edades", media: "Audios y videos", path: "Secuencia de estudio", access: "Producto internacional", admin: "Datos locales", preflight: "Lista técnica" },
-    brandSub: "Biblia y lecciones en contexto", bookmark: "Marcador", savedHere: "Guardado en este dispositivo", continue: "Seguir leyendo", search: "Buscar", searchPh: "Libro, lección o tema", lang: "Idioma",
+    nav: { bible: "Biblia", reader: "Lectura", lessons: "SUMERGIDOS EN LA PALABRA", media: "Medios", path: "Mi camino", access: "Acceso", admin: "Panel", preflight: "Preflight" },
+    kick: { reader: "Modo lectura", lessons: "4 inmersiones × 4 edades", media: "Audios y videos", path: "Secuencia de estudio", access: "Producto internacional", admin: "Datos locales", preflight: "Lista técnica" },
+    brandSub: "Biblia e inmersiones en contexto", bookmark: "Marcador", savedHere: "Guardado en este dispositivo", continue: "Seguir leyendo", search: "Buscar", searchPh: "Libro, inmersión o tema", lang: "Idioma",
     all: "Todos", allAges: "Todas", old: "Antiguo", new: "Nuevo", openBookmark: "Abrir marcador", oldT: "Antiguo Testamento", newT: "Nuevo Testamento",
-    readChapter: "Leer capítulo", usedIn: (n) => (n ? "Usado en " + n + (n === 1 ? " lección" : " lecciones") : "Lectura"),
-    back: "Volver", backLesson: "Volver a la lección", prev: "Anterior", next: "Siguiente", mark: "Marcador", copy: "Copiar", fav: "Favorito",
-    years: "años", open: "Abrir lección", done: "Hecha", markDone: "Marcar hecha", undone: "Desmarcar", noLesson: "Ninguna lección para este filtro.", noChapter: "Ningún capítulo para este filtro.",
-    tabs: { inicio: "Para empezar", historia: "La historia", biblia: "En la Biblia", desafio: "Desafío", aprend: "Aprendimos", orar: "Oración", diario: "Mi diario", midia: "Medios", mapa: "Mapa", contexto: "Contexto", quiz: "Quiz", conversa: "Conversación", missao: "Misión" },
+    readChapter: "Leer capítulo", usedIn: (n) => (n ? "Usado en " + n + (n === 1 ? " inmersión" : " inmersiones") : "Lectura"),
+    back: "Volver", backLesson: "Volver a la inmersión", prev: "Anterior", next: "Siguiente", mark: "Marcador", copy: "Copiar", fav: "Favorito",
+    years: "años", open: "Abrir inmersión", done: "Hecha", markDone: "Marcar hecha", undone: "Desmarcar", noLesson: "Ninguna inmersión para este filtro.", noChapter: "Ningún capítulo para este filtro.",
+    tabs: { inicio: "Para empezar", historia: "La historia", biblia: "En la Biblia", desafio: "Desafío", aprend: "Aprendimos", orar: "Oración", diario: "Inmersión en el misterio", midia: "Video y podcast", midiaPod: "Podcast", midiaVid: "Video", mapa: "Mapa", contexto: "Contexto", quiz: "Quiz", conversa: "Conversación", missao: "Misión" },
     answers: "Ver respuestas", central: "Frase central", passage: "Pasaje", refsHelp: "Toca una referencia para leer el versículo destacado en la Biblia.",
-    diaryHelp: "Escribe lo que aprendiste, una pregunta o una oración. Se guarda solo en este dispositivo.", diaryPh: "Hoy aprendí que...", saved: "Guardado", empty: "Esta parte aún no fue escrita para esta edad.",
-    trans: "Traducción del texto de la lección en revisión: el texto de abajo está en portugués. Los versículos están en español (RV 1909).", lessonsWord: "Lecciones", progress: "Progreso", languages: "Idiomas", doneLocal: "hechas en este dispositivo",
+    diaryHelp: "Inmersión en el misterio es tu diario. Aquí es tu tiempo en lo secreto, donde conversas con el Espíritu Santo y anotas todo lo que Él trae a tu corazón. Se guarda solo en este dispositivo.", diaryPh: "Hoy aprendí que...", saved: "Guardado", empty: "Esta parte aún no fue escrita para esta edad.", soon: "El video y el podcast de esta lección se están preparando y llegan pronto.", soonPod: "El podcast de esta lección se está preparando y llega pronto.", soonVid: "El video de esta lección se está preparando y llega pronto.",
+    trans: "Traducción del texto de la inmersión en revisión: el texto de abajo está en portugués. Los versículos están en español (RV 1909).", lessonsWord: "SUMERGIDOS EN LA PALABRA", progress: "Progreso", languages: "Idiomas", doneLocal: "hechas en este dispositivo",
     chapters: "Capítulos", testaments: "Testamentos", favs: "Favoritos", offline: "en la app, sin conexión", oldnew: "antiguo y nuevo", local: "guardados localmente",
-    audios: "Audios", videos: "Videos", planned: "en preparación", ready: "listo", videoOf: "Video de la lección",
-    pathTitle: "4 lecciones × 4 edades", pathText: (d) => d + " de 16 lecciones hechas en este dispositivo.", summaryNone: "Este capítulo aparece en las lecciones:", summaryNoLessons: "Resumen aún no escrito para este capítulo.",
+    audios: "Audios", videos: "Videos", planned: "en preparación", ready: "listo", videoOf: "Video de la inmersión",
+    pathTitle: "4 inmersiones × 4 edades", pathText: (d) => d + " de 16 inmersiones hechas en este dispositivo.", summaryNone: "Este capítulo aparece en las inmersiones:", summaryNoLessons: "Resumen aún no escrito para este capítulo.",
     copied: "Copiado.",
   },
 };
@@ -113,7 +117,7 @@ const preflightItems = [
   { status: "ok", label: "Bíblia", text: "132 capítulos citados nas 16 lições, em PT (Almeida 1911), EN (KJV) e ES (RV 1909), domínio público." },
   { status: "ok", label: "Lições 4x4", text: "16 lições (Luz Verdadeira, Nascimento, Tempestade, Daniel 6) x (3-6, 7-10, 11-14, 15-18), texto revisado da Naira." },
   { status: "warn", label: "Tradução", text: "Corpo das lições em EN/ES em revisão: aparece em português, com aviso. Títulos, frase central e Bíblia já traduzidos." },
-  { status: "warn", label: "Vídeos", text: "Vídeos das lições (NotebookLM) em preparação." },
+  { status: "warn", label: "Vídeos", text: "Vídeos das lições em preparação." },
 ];
 
 function loadWatched() {
@@ -231,6 +235,25 @@ function setVeilLevel(level) {
 function getLesson(id) {
   return LIC.licoes[id];
 }
+// Tg1264: 3-10 so video; 11-14 video e podcast; 15-18 so podcast.
+function mediaKind(id) {
+  const l = getLesson(id), a = l ? String(l.idade) : "";
+  return (a === "3-6" || a === "7-10") ? "vid" : a === "11-14" ? "both" : "pod";
+}
+function mediaLabel(tr, id) { const k = mediaKind(id); return k === "vid" ? tr.tabs.midiaVid : k === "both" ? tr.tabs.midia : tr.tabs.midiaPod; }
+function mediaSoon(tr, id) { const k = mediaKind(id); return k === "vid" ? tr.soonVid : k === "both" ? tr.soon : tr.soonPod; }
+function isKids(id) {
+  const l = getLesson(id);
+  return !!l && ["3-6", "7-10", "11-14"].includes(String(l.idade));
+}
+
+function diveAge(lesson) {
+  const [a, b] = String(lesson.idade).split("-");
+  if (state.language === "en") return `DIVING INTO THE WORD, AGES ${a} TO ${b}`;
+  if (state.language === "es") return `SUMERGIDOS EN LA PALABRA DE ${a} A ${b} AÑOS`;
+  return `MERGULHANDO NA PALAVRA DE ${a} A ${b} ANOS`;
+}
+
 function lessonTitle(lesson) {
   return L3(SERIES[lesson.serie] && SERIES[lesson.serie].titulo);
 }
@@ -246,7 +269,7 @@ function esc(text) {
 
 function lessonTabs(id) {
   const tabs = ["inicio", "historia", "biblia", "desafio", "aprend", "orar", "diario"];
-  if (MEDIA.some((m) => m.lesson === id && m.src)) tabs.push("midia");
+  tabs.push("midia");
   if (PILOT[id]) tabs.push("mapa", "contexto", "quiz", "conversa", "missao");
   return tabs;
 }
@@ -277,7 +300,28 @@ function refPreview(ref) {
   return text.length > 150 ? text.slice(0, 147) + "..." : text;
 }
 
+const TAB_SUM = {
+  inicio: "A porta de entrada da lição. A frase central e a passagem bíblica que vamos mergulhar.",
+  historia: "A história bíblica contada parte por parte, para ler com calma.",
+  biblia: "Os versículos da lição. Toque em cada um para ler direto na Bíblia.",
+  desafio: "Atividade para pensar e conferir no texto bíblico. As respostas ficam no final.",
+  aprend: "O resumo do que esta lição nos ensina.",
+  orar: "Uma oração para fechar a lição com Deus.",
+  diario: "",
+  midia: "Para ver e ouvir a lição.",
+  mapa: "Os lugares por onde a história passa.",
+  contexto: "Detalhes do tempo e do texto bíblico que ajudam a entender melhor a história.",
+  quiz: "Perguntas rápidas para ver o que ficou da lição. A resposta certa vem em negrito.",
+  conversa: "Perguntas para conversar em família ou no grupo depois da lição.",
+  missao: "Uma tarefa prática para viver a lição durante a semana, fora da tela.",
+};
+
 function moduleHtml(id, panel) {
+  const sum = state.language === "pt" && TAB_SUM[panel] ? `<p class="tab-sum">${TAB_SUM[panel]}</p>` : "";
+  return sum + moduleHtmlBody(id, panel);
+}
+
+function moduleHtmlBody(id, panel) {
   const base = getLesson(id);
   const trd = base.tr && base.tr[state.language];
   const lesson = trd ? Object.assign({}, base, trd) : base;
@@ -288,9 +332,8 @@ function moduleHtml(id, panel) {
     return notice + PILOT[id][panel];
   }
   if (panel === "inicio") {
-    return `<p class="eyebrow">${lesson.idade} ${tr.years} · ${esc(lessonTheme(lesson))}</p><h2>${esc(lessonTitle(lesson))}</h2>` +
-      (L3(lesson.frase) ? `<blockquote class="frase"><small>${tr.central}</small>${esc(L3(lesson.frase))}</blockquote>` : "") +
-      `<p class="passagem"><b>${tr.passage}:</b> ${esc(lessonPassage(lesson))}</p>` + notice + (lesson.inicio || emptyBox);
+    return (L3(lesson.frase) ? `<blockquote class="frase"><small>${tr.central}</small>${esc(L3(lesson.frase))}</blockquote>` : "") +
+      `<p class="passagem"><b>${tr.passage}:</b> ${esc(lessonPassage(lesson))}</p>` + notice + (lesson.inicio || (PILOT[id] && PILOT[id].inicio) || emptyBox);
   }
   if (panel === "historia") {
     if (!lesson.partes.length) return notice + emptyBox;
@@ -308,12 +351,16 @@ function moduleHtml(id, panel) {
   if (panel === "orar") return notice + (lesson.orar || emptyBox);
   if (panel === "diario") {
     const saved = localStorage.getItem(`cv-diario-${id}`) || "";
-    return `<p class="eyebrow">${esc(lessonTitle(lesson))} · ${lesson.idade} ${tr.years}</p><h2>${tr.tabs.diario}</h2><p>${tr.diaryHelp}</p>` +
+    return `<h2>${tr.tabs.diario}</h2><p>${tr.diaryHelp}</p>` +
       `<textarea id="diaryText" class="diary" rows="9" placeholder="${esc(tr.diaryPh)}">${esc(saved)}</textarea><p class="result-text" id="diaryStatus"></p>`;
   }
   if (panel === "midia") {
-    return `<h2>${tr.tabs.midia}</h2>` + MEDIA.filter((m) => m.lesson === id && m.src).map((m) =>
-      `<div class="audio-item"><b>${esc(L3(m.title))}</b><audio controls preload="none" src="${m.src}"></audio></div>`).join("");
+    const k = mediaKind(id);
+    const items = MEDIA.filter((m) => m.lesson === id && m.src && m.status === "ok" && !(k === "vid" && m.format !== "video") && !(k === "pod" && m.format === "video"));
+    const head = `<h2>${mediaLabel(tr, id)}</h2>`;
+    if (!items.length) return head + `<p>${mediaSoon(tr, id)}</p>`;
+    return head + items.map((m) =>
+      `<div class="audio-item"><b>${esc(L3(m.title))}</b>${m.format === "video" ? `<video controls playsinline preload="metadata" src="${m.src}"></video>` : `<audio controls preload="none" src="${m.src}"></audio>`}</div>`).join("");
   }
   return emptyBox;
 }
@@ -327,7 +374,7 @@ function renderModuleNav(id) {
     button.type = "button";
     button.dataset.panel = panel;
     button.dataset.scene = scenes[i % 4];
-    button.textContent = t().tabs[panel];
+    button.textContent = panel === "midia" ? mediaLabel(t(), id) : t().tabs[panel];
     button.addEventListener("click", () => renderModulePanel(panel));
     return button;
   }));
@@ -371,8 +418,8 @@ function renderModulePanel(panel) {
 
 function renderModuleHeader(id) {
   const lesson = getLesson(id);
-  document.getElementById("moduleMeta").textContent = `${state.language.toUpperCase()} · ${lesson.idade} ${t().years} · ${lessonTheme(lesson)}`;
-  document.getElementById("moduleTitle").textContent = lessonTitle(lesson);
+  document.getElementById("moduleMeta").textContent = diveAge(lesson);
+  document.getElementById("moduleTitle").textContent = lessonTitle(lesson).toUpperCase();
   const done = document.getElementById("moduleDone");
   done.textContent = state.watched.includes(id) ? `✓ ${t().done}` : t().markDone;
   done.classList.toggle("active", state.watched.includes(id));
@@ -576,9 +623,9 @@ function renderLessons() {
     const done = state.watched.includes(lesson.id);
     node.dataset.tone = SERIES[lesson.serie].tone || "teal";
     if (lesson.serie === LIC.ordem[0].split("-")[0]) node.classList.add("featured");
-    node.querySelector("h2").textContent = lessonTitle(lesson);
+    node.querySelector("h2").textContent = lessonTitle(lesson).toUpperCase();
     node.querySelector("p").textContent = L3(lesson.frase) || lessonTheme(lesson);
-    node.querySelector(".meta-row").innerHTML = `<span class="pill path-age">${lesson.idade} ${tr.years}</span><span class="pill">${esc(lessonTheme(lesson))}</span>` + (done ? `<span class="pill">✓ ${tr.done}</span>` : "");
+    node.querySelector(".meta-row").innerHTML = `<span class="pill path-age">${diveAge(lesson)}</span><span class="pill">${esc(lessonTheme(lesson))}</span>` + (done ? `<span class="pill">✓ ${tr.done}</span>` : "");
     const primary = node.querySelector(".primary-action");
     primary.textContent = tr.open;
     primary.addEventListener("click", () => openLessonModule(lesson.id));
@@ -632,7 +679,7 @@ function renderMedia() {
       card.className = "media-card";
       const typeLabel = item.type === "video" ? tr.videoOf : tr.audios;
       const ready = item.status === "ok" && item.src;
-      const player = ready ? `<audio controls preload="none" src="${item.src}"></audio>` : "";
+      const player = !ready ? "" : item.format === "video" ? `<video controls playsinline preload="metadata" src="${item.src}"></video>` : `<audio controls preload="none" src="${item.src}"></audio>`;
       card.innerHTML = `
         <div class="media-thumb" data-type="${item.type}" aria-hidden="true"><span>${item.type === "video" ? "▶" : "♪"}</span></div>
         <div class="media-body">
@@ -745,7 +792,7 @@ function showSummary() {
   box.innerHTML = (text ? `<p>${esc(text)}</p>` : "") +
     (ids.length ? `<p><b>${tr.summaryNone}</b></p><div class="refs">` + ids.map((id) => {
       const lesson = getLesson(id);
-      return `<button type="button" class="ref-btn" data-lesson="${id}"><b>${esc(lessonTitle(lesson))}</b><span>${lesson.idade} ${tr.years}</span></button>`;
+      return `<button type="button" class="ref-btn" data-lesson="${id}"><b>${esc(lessonTitle(lesson).toUpperCase())}</b><span>${diveAge(lesson)}</span></button>`;
     }).join("") + "</div>" : (text ? "" : `<p>${tr.summaryNoLessons}</p>`));
   box.querySelectorAll("button[data-lesson]").forEach((button) => button.addEventListener("click", () => {
     document.getElementById("summaryDialog").close();
@@ -877,7 +924,7 @@ document.getElementById("chapterForm").addEventListener("submit", (event) => {
 });
 document.getElementById("lessonForm").addEventListener("submit", (event) => {
   event.preventDefault();
-  document.getElementById("lessonAdminResult").textContent = "Demonstracao: as licoes oficiais vem de licoes.js (texto revisado da Naira).";
+  document.getElementById("lessonAdminResult").textContent = "Demonstracao: os mergulhos oficiais vem de licoes.js (texto revisado da Naira).";
   event.currentTarget.reset();
 });
 
@@ -904,3 +951,8 @@ setView("lessons");
 openRouteFromHash();
 window.addEventListener("hashchange", openRouteFromHash);
 
+
+// Painel e Preflight sao internos: so aparecem com ?admin=1 (Naira Tg1222)
+if (!new URLSearchParams(location.search).has("admin")) {
+  document.querySelectorAll('.nav-tab[data-view="admin"], .nav-tab[data-view="preflight"], .nav-tab[data-view="access"]').forEach((b) => b.remove());
+}
