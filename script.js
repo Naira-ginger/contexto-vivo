@@ -57,7 +57,7 @@ const T = {
     tabs: { inicio: "Getting started", historia: "The story", biblia: "In the Bible", desafio: "Challenge", aprend: "What we learned", orar: "Prayer", diario: "My journal", midia: "Media", mapa: "Map", contexto: "Context", quiz: "Quiz", conversa: "Talk", missao: "Mission" },
     answers: "Show answers", central: "Key sentence", passage: "Passage", refsHelp: "Tap a reference to read the highlighted verse in the Bible.",
     diaryHelp: "Write what you learned, a question or a prayer. It is saved only on this device.", diaryPh: "Today I learned that...", saved: "Saved", empty: "This part has not been written for this age group yet.",
-    trans: "Translation of the lesson text is under review: the text below is in Portuguese. Bible verses are in English (KJV).", lessonsWord: "Lessons", progress: "Progress", languages: "Languages", doneLocal: "done on this device",
+    transOk: "English translation of the lesson, under review. Bible verses: KJV.", trans: "Translation of the lesson text is under review: the text below is in Portuguese. Bible verses are in English (KJV).", lessonsWord: "Lessons", progress: "Progress", languages: "Languages", doneLocal: "done on this device",
     chapters: "Chapters", testaments: "Testaments", favs: "Favorites", offline: "in the app, offline", oldnew: "old and new", local: "saved locally",
     audios: "Audio", videos: "Videos", planned: "in preparation", ready: "ready", videoOf: "Lesson video",
     pathTitle: "4 lessons × 4 ages", pathText: (d) => d + " of 16 lessons done on this device.", summaryNone: "This chapter appears in the lessons:", summaryNoLessons: "Summary not written yet for this chapter.",
@@ -278,9 +278,11 @@ function refPreview(ref) {
 }
 
 function moduleHtml(id, panel) {
-  const lesson = getLesson(id);
+  const base = getLesson(id);
+  const trd = base.tr && base.tr[state.language];
+  const lesson = trd ? Object.assign({}, base, trd) : base;
   const tr = t();
-  const notice = tr.trans ? `<p class="note trans">${tr.trans}</p>` : "";
+  const notice = trd ? (tr.transOk ? `<p class="note trans">${tr.transOk}</p>` : "") : (tr.trans ? `<p class="note trans">${tr.trans}</p>` : "");
   const emptyBox = `<p class="note">${tr.empty}</p>`;
   if (PILOT[id] && PILOT[id][panel] && ["mapa", "contexto", "quiz", "conversa", "missao"].includes(panel)) {
     return notice + PILOT[id][panel];
